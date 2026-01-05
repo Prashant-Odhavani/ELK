@@ -1,0 +1,9 @@
+# JVM Heap Settings for Logstash
+-Xms512m
+-Xmx512m
+
+# GC Settings
+-XX:+UseG1GC
+
+# Heap dump path
+-XX:HeapDumpPath=/usr/share/logstash/data

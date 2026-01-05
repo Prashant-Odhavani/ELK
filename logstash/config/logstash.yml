@@ -1,0 +1,23 @@
+# Logstash Configuration
+# Pipeline settings
+pipeline.workers: 2
+pipeline.batch.size: 1000
+pipeline.batch.delay: 50
+
+# Queue settings
+queue.type: memory
+queue.max_bytes: 1gb
+
+# Dead Letter Queue
+dead_letter_queue.enable: false
+
+# Monitoring
+xpack.monitoring.enabled: false
+
+# Log settings
+log.level: info
+path.logs: /usr/share/logstash/logs
+
+# Config reload
+config.reload.automatic: true
+config.reload.interval: 3s
